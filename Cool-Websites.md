@@ -11,9 +11,9 @@ https://www.data-to-viz.com/
 
 https://python-graph-gallery.com/
 
-https://www.d3-graph-gallery.com/index.html
+https://www.d3-graph-gallery.com/
 
-https://www.r-graph-gallery.com/index.html
+https://www.r-graph-gallery.com/
 
 http://truth-and-beauty.net/
 
