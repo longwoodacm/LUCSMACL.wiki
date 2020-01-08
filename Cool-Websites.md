@@ -12,6 +12,8 @@ https://www.d3-graph-gallery.com/index.html
 
 https://www.r-graph-gallery.com/index.html
 
+https://towardsdatascience.com/
+
 http://truth-and-beauty.net/
 
 https://www.informationisbeautifulawards.com/
